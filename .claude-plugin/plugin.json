@@ -1,0 +1,11 @@
+{
+  "name": "growthos",
+  "version": "1.0.0",
+  "description": "Work your Growth OS task loop from Claude Code: start a step, answer its tasks in the given form, submit, and read the result, on your own Claude plan.",
+  "author": {
+    "name": "Exponic"
+  },
+  "homepage": "https://exponic.ai",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://exponic.ai/legal/privacy"
+}

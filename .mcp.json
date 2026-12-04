@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "growthos": {
+      "type": "http",
+      "url": "https://agent.exponic.ai/mcp"
+    }
+  }
+}

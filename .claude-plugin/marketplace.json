@@ -1,0 +1,15 @@
+{
+  "name": "growthos",
+  "owner": {
+    "name": "Exponic"
+  },
+  "description": "Growth OS by Exponic for Claude Code: the Growth OS connector and its task-loop skill.",
+  "plugins": [
+    {
+      "name": "growthos",
+      "source": "./",
+      "description": "Growth OS connector and task-loop skill for Claude Code.",
+      "version": "1.0.0"
+    }
+  ]
+}
