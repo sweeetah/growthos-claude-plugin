@@ -2,7 +2,8 @@
   "mcpServers": {
     "growthos": {
       "type": "http",
-      "url": "https://agent.exponic.ai/mcp"
+      "url": "https://agent.exponic.ai/mcp",
+      "oauth": { "clientId": "UpAGBXf4TI1owKhD", "callbackPort": 33418 }
     }
   }
 }

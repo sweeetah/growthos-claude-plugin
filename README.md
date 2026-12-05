@@ -12,7 +12,7 @@ This plugin connects Claude Code to Growth OS by Exponic. It adds the Growth OS 
 Or add only the connector:
 
 ```
-claude mcp add --transport http growthos https://agent.exponic.ai/mcp
+claude mcp add --transport http --client-id UpAGBXf4TI1owKhD --callback-port 33418 growthos https://agent.exponic.ai/mcp
 ```
 
 ## Sign in
